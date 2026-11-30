@@ -4,7 +4,6 @@
 ### Portfolio : https://ibrarizqy.github.io/IbraRizqy/
 
 ### About Me
-- I’m currently learning unity.
-- I really enjoy working with data and AI.
+- Currently employed fulltime internship at Lotte Shopping Medan.
+- Data & AI enthusiast
 - How to reach me: [@ibra_rizqy](mailto:rizqyibra@example.com) | [LinkedIn](https://www.linkedin.com/in/ibra-rizqy-7aa2021a0/)
-
