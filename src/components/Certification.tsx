@@ -2,37 +2,17 @@ import type { CertificationProps } from "./types";
 
 function Certification({ certifications }: CertificationProps) {
   return (
-    <div className="py-20">
-      <h2
-        id="Certifications"
-        className="scroll-mt-22 text-3xl font-bold text-teal-400 mb-2"
-      >
-        Certifications
-      </h2>
-      <p className="mb-8">Here are some of the certifications I have earned.</p>
-      <div className="grid md:grid-cols-2 gap-6 mb-12">
-        {certifications.map((cert, index) => (
-          <div
-            key={index}
-            className="border border-slate-700 p-4 rounded-lg bg-slate-900 text-white shadow-md hover:bg-teal-700 transition-colors duration-300 ease-in-out"
-          >
-            <h3 className="text-xl font-semibold">{cert.title}</h3>
-            <p className="text-gray-300">{cert.issuer}</p>
-            <p className="text-sm text-gray-400">{cert.date}</p>
-            {cert.link && (
-              <a
-                href={cert.link}
-                className="text-teal-400 hover:underline text-sm mt-2 inline-block"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                View Certificate
-              </a>
-            )}
-          </div>
-        ))}
+    <section id="Certifications" className="scroll-mt-24 bg-[#ebe9e2] py-24">
+      <div className="section-wrap">
+        <p className="eyebrow">Learning never stops</p><h2 className="section-title">Certifications.</h2>
+        <p className="section-copy mt-5">A selection of courses and challenges that keep my toolkit growing.</p>
+        <div className="mt-10 grid gap-4 md:grid-cols-2">
+          {certifications.map((cert) => <a key={cert.title} href={cert.link} target="_blank" rel="noopener noreferrer" className="group flex items-start justify-between gap-5 rounded-2xl border border-slate-300/70 bg-[#f7f5f0] p-6 transition hover:-translate-y-1 hover:border-[#e96845]">
+            <div><p className="text-lg font-bold tracking-tight group-hover:text-[#e96845]">{cert.title}</p><p className="mt-2 text-sm text-slate-600">{cert.issuer} · {cert.date}</p></div><span className="outline-arrow shrink-0 text-[#e96845]">↗</span>
+          </a>)}
+        </div>
       </div>
-    </div>
+    </section>
   );
 }
 

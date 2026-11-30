@@ -39,8 +39,8 @@ export const projectData: ProjectData[] = [
   {
     name: "Sexually Objectifying Prompt Detection",
     description:
-      "A Python NLP system using Sentence-BERT and an MLP classifier, integrated into a Chrome extension with FastAPI and Firebase.",
-    link: "https://github.com/IbraRizqy/Sexually-Objectifying-Prompt-Detection",
+      "A Python NLP system using Sentence-BERT and an MLP classifier, integrated into a Chrome extension with FastAPI and Firebase. Conference paper coming soon.",
+    link: "https://repositori.usu.ac.id/handle/123456789/115466",
     category: "Machine Learning",
   },
   {

@@ -1,40 +1,13 @@
 import type { ProjectData } from "./types";
 
-function SingleProject({ name, description, link }: ProjectData) {
-    const images = import.meta.glob("../assets/*.png", {
-      eager: true,
-      as: "url",
-    });
-
-
+function SingleProject({ name, description, link, category }: ProjectData) {
+  const images = import.meta.glob("../assets/*.png", { eager: true, as: "url" });
+  const image = images[`../assets/${name.toLowerCase()}.png`] || images["../assets/default.png"];
   return (
-    <>
-      <div className="p-4 border border-slate-700 rounded-lg shadow-md transition duration-300 bg-slate-900 hover:bg-teal-700 hover:shadow-lg text-white">
-        <img
-          src={
-            images[`../assets/${name.toLowerCase()}.png`]
-              ? images[`../assets/${name.toLowerCase()}.png`]
-              : images["../assets/default.png"]
-          }
-          alt={name}
-          className="w-48 h-48 object-cover mb-4 rounded mx-auto"
-        />
-        <h2 className="text-xl font-semibold mb-2 text-center">{name}</h2>
-        <p className="text-gray-300 mb-4 max-w-[400px] mx-auto text-center">
-          {description}
-        </p>
-        <div className="text-center">
-          <a
-            href={link}
-            className="text-teal-400 hover:underline"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View Project
-          </a>
-        </div>
-      </div>
-    </>
+    <article className="group overflow-hidden rounded-2xl border border-slate-200 bg-white transition hover:-translate-y-1 hover:border-[#e96845]/50 hover:shadow-xl hover:shadow-slate-900/10">
+      <div className="relative overflow-hidden bg-[#ebe9e2] p-5"><img src={image} alt={name} className="aspect-[1.7/1] w-full rounded-xl object-cover transition duration-500 group-hover:scale-105" /></div>
+      <div className="p-6"><p className="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-[#e96845]">{category}</p><h3 className="mt-2 text-xl font-bold tracking-tight">{name}</h3><p className="mt-3 min-h-14 text-sm leading-6 text-slate-600">{description}</p><a href={link} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-slate-900 hover:text-[#e96845]">View project <span className="outline-arrow text-[#e96845]">↗</span></a></div>
+    </article>
   );
 }
 

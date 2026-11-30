@@ -1,73 +1,19 @@
 function Ee() {
+  const timeline = [
+    ["01", "Frontend Developer Intern", "Bahasa Kinerja Utama · Jakarta (Remote) · Aug 2025 - Dec 2025", <>Developed transcription interfaces with React and Redux for <a href="https://dikte.in" target="_blank" rel="noopener noreferrer" className="text-[#e96845] hover:underline">Dikte.in</a>, including API integrations and asynchronous workflows.</>],
+    ["02", "Information Technology Intern", "Pusat Penelitian Kelapa Sawit · Medan · Jun 2025 - Aug 2025", "Organized farmer profile data and developed project and task management interfaces with Laravel and Tailwind CSS."],
+    ["03", "Laboratory Assistant", "Information Technology Laboratory Group, USU · 2024 - 2026", "Maintained laboratory inventory and assisted students with object-oriented programming concepts and practical exercises."],
+    ["04", "Bachelor of Information Technology", "Universitas Sumatera Utara · 2022 - 2026", "Focused on software development, data processing, machine learning, and data analytics."],
+  ];
   return (
-    <>
-      <div>
-        <div id="Experience" className="scroll-mt-22 mb-8">
-          <h1 className="text-3xl font-bold text-teal-400 mb-2">
-            Education & Experience
-          </h1>
-          <p className="mb-4">
-            Here are some of my educational background and work experiences.
-          </p>
+    <section id="Experience" className="section-wrap scroll-mt-24 py-24">
+      <div className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr]">
+        <div><p className="eyebrow">The journey so far</p><h2 className="section-title">Experience &<br />education.</h2><p className="section-copy mt-6">A timeline of the roles and learning experiences that shaped how I build.</p></div>
+        <div className="divide-y divide-slate-200 border-y border-slate-200">
+          {timeline.map(([number, title, meta, copy]) => <article key={String(number)} className="grid gap-4 py-7 sm:grid-cols-[3rem_1fr]"><span className="font-mono text-sm text-[#e96845]">{number}</span><div><h3 className="text-xl font-bold tracking-tight">{title}</h3><p className="mt-1 text-sm font-medium text-[#e96845]">{meta}</p><p className="mt-3 max-w-2xl leading-7 text-slate-600">{copy}</p></div></article>)}
         </div>
       </div>
-      <div className="border-l-2 border-teal-500 pl-6 mb-12">
-        <div className="mb-8 ">
-          <h3 className="text-xl font-semibold text-white">
-            Frontend Developer Intern
-          </h3>
-          <span className="text-teal-400 text-sm">
-            Bahasa Kinerja Utama • Jakarta (Remote) • Aug 2025 - Dec 2025
-          </span>
-          <p className="text-gray-300 mt-2">
-            Developed transcription interfaces with React and Redux for&nbsp;
-            <a href="https://dikte.in" target="_blank" rel="noopener noreferrer" className="text-teal-400 hover:underline">
-              Dikte.in
-            </a>
-            , including API integrations and asynchronous
-            workflows for recorded and live audio, video, YouTube, and online
-            meetings.
-          </p>
-        </div>
-        <div className="mb-8">
-          <h3 className="text-xl font-semibold text-white">
-            Information Technology Intern
-          </h3>
-          <span className="text-teal-400 text-sm">
-            Pusat Penelitian Kelapa Sawit • Medan • Jun 2025 - Aug 2025
-          </span>
-          <p className="text-gray-300 mt-2">
-            Organized farmer profile data and developed project and task
-            management interfaces with Laravel and Tailwind CSS.
-          </p>
-        </div>
-        <div className="mb-8">
-          <h3 className="text-xl font-semibold text-white">
-            Laboratory Assistant
-          </h3>
-          <span className="text-teal-400 text-sm">
-            Information Technology Laboratory Group, USU • 2024 - 2026
-          </span>
-          <p className="text-gray-300 mt-2">
-            Maintained laboratory inventory and assisted students with
-            object-oriented programming concepts, practical exercises, and
-            technical questions.
-          </p>
-        </div>
-        <div className="mb-8">
-          <h3 className="text-xl font-semibold text-white">
-            Bachelor of Information Technology
-          </h3>
-          <span className="text-teal-400 text-sm">
-            Universitas Sumatera Utara • 2022 - 2026
-          </span>
-          <p className="text-gray-300 mt-2">
-            Focused on software development, data processing, machine learning,
-            and data analytics.
-          </p>
-        </div>
-      </div>
-    </>
+    </section>
   );
 }
 

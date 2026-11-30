@@ -1,14 +1,5 @@
-
 function Footer() {
-  return (
-    <>
-      <footer className="text-center p-4 bg-slate-900 text-gray-300">
-        <p>
-          &copy; 2025 made with React JS by Ibra Rizqy. All rights reserved.
-        </p>
-      </footer>
-    </>
-  );
+  return <footer className="bg-[#101820] py-6 text-center text-xs text-slate-400"><p>© 2025 Ibra Rizqy · Built with React & Tailwind CSS</p></footer>;
 }
 
 export default Footer;

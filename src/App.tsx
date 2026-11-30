@@ -1,3 +1,4 @@
+import "./App.css";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Project from "./components/Project";
@@ -11,9 +12,9 @@ import Contact from "./components/Contact";
 
 function App() {
   return (
-    <div>
+    <div className="app-shell text-slate-900">
       <Navbar />
-      <main className="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-32 py-8 from-slate-800 to-slate-800 bg-gradient-to-b text-white">
+      <main>
         <Hero />
         <Ee />
         <Certification certifications={certifications} />

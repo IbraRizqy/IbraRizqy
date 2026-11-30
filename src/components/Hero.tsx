@@ -1,61 +1,36 @@
 function Hero() {
-  const images = import.meta.glob("../assets/*.jpg", {
-    eager: true,
-    as: "url",
-  });
+  const images = import.meta.glob("../assets/*.jpg", { eager: true, as: "url" });
+
   return (
-    <>
-      <div className="container flex flex-row justify-between h-screen">
-        <div className="w-1/2 flex flex-col">
-          <section className="min-h-screen flex flex-col justify-center text-start pe-4 bg-gradient-to-b">
-            <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-white mb-4">
-              Hi! I'm <span className="text-teal-400">Ibra Rizqy</span>
-            </h1>
-            <p className="text-md sm:text-xl text-gray-200 mb-2">
-              Information Technology fresh graduate from Universitas Sumatera
-              Utara
-            </p>
-            <p className="text-md sm:text-lg text-gray-400 max-w-xl mb-4 hidden sm:flex">
-              Software development, data processing, and machine learning across
-              web, mobile, and practical AI projects.
-            </p>
-
-            <div className="flex flex-wrap gap-2 ">
-              <img src="https://img.shields.io/badge/-JavaScript-333?style=flat&logo=javascript" />
-              <img src="https://img.shields.io/badge/-Python-333?style=flat&logo=python" />
-              <img src="https://img.shields.io/badge/-C++-333?style=flat&logo=c%2B%2B" />
-              <img src="https://img.shields.io/badge/-HTML5-333?style=flat&logo=html5" />
-              <img src="https://img.shields.io/badge/-CSS3-333?style=flat&logo=css3" />
-              <img src="https://img.shields.io/badge/-VS%20Code-333?style=flat&logo=visual-studio-code" />
-              <img src="https://img.shields.io/badge/-React-333?style=flat&logo=react" />
-              <img src="https://img.shields.io/badge/-Laravel-333?style=flat&logo=laravel" />
-              <img src="https://img.shields.io/badge/-PHP-333?style=flat&logo=php" />
-              <img src="https://img.shields.io/badge/-Tailwind_CSS-333?style=flat&logo=tailwind-css" />
-              <img src="https://img.shields.io/badge/-Bootstrap-333?style=flat&logo=bootstrap" />
-              <img src="https://img.shields.io/badge/-TypeScript-333?style=flat&logo=typescript" />
-              <img src="https://img.shields.io/badge/-Angular-333?style=flat&logo=angular" />
-              <img src="https://img.shields.io/badge/-Next.js-333?style=flat&logo=next.js" />
-              <img src="https://img.shields.io/badge/-Vue.js-333?style=flat&logo=vue.js" />
-              <img src="https://img.shields.io/badge/-Python-333?style=flat&logo=python" />
-              <img src="https://img.shields.io/badge/-C%23-333?style=flat&logo=csharp" />
-              <img src="https://img.shields.io/badge/-SQL-333?style=flat&logo=mysql" />
-              <img src="https://img.shields.io/badge/-Flask-333?style=flat&logo=flask" />
-              <img src="https://img.shields.io/badge/-Firebase-333?style=flat&logo=firebase" />
-              <img src="https://img.shields.io/badge/-Unity-333?style=flat&logo=unity" />
-              <img src="https://img.shields.io/badge/-Roboflow-333?style=flat&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMzIgMzIiIHdpZHRoPSIzMiIgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHJlY3QgeD0iNSIgeT0iNSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNiIgc3R5bGU9ImZpbGw6IzgwOGZmZiIvPjxwYXRoIGQ9Ik0yMyAxMC41aC0xLjN2Mi4zYzAtLjMuMi41LjUuNWgxLjNjLjMgMCAuNS0uMi41LS41di0yLjNjMC0uMy0uMi0uNS0uNS0uNXptLTIuNSAxLjRjLS4xLjEtLjIuMi0uMi4zdjEuN2MwIC4xLjEuMi4yLjJoMS43Yy4xIDAgLjItLjEuMi0uMnYtMS43YzAtLjEtLjEtLjItLjItLjJoLTEuN3ptMS41IDEuM2MtLjEuMS0uMi4yLS4yLjN2MS43YzAgLjEuMS4yLjIuMmgxLjdjLjEgMCAuMi0uMS4yLS4ydi0xLjdjMC0uMS0uMS0uMi0uMi0uMmgtMS43eiIvPjwvc3ZnPg==" />
-            </div>
-          </section>
+    <section className="relative overflow-hidden bg-[#17212b] pt-16 text-white">
+      <div className="absolute -right-36 -top-32 h-[32rem] w-[32rem] rounded-full border border-[#e96845]/20" />
+      <div className="absolute right-0 top-0 h-96 w-96 bg-[#e96845]/10 blur-3xl" />
+      <div className="section-wrap relative grid min-h-[calc(100vh-5rem)] items-center gap-14 py-16 lg:grid-cols-[1.1fr_0.9fr]">
+        <div>
+          <p className="eyebrow mb-6">Fresh Graduate · Data enthusiast</p>
+          <h1 className="max-w-3xl text-5xl font-bold leading-[0.98] tracking-[-0.07em] sm:text-7xl">
+            Build to adapt, driven to <span className="text-[#f58a68]">grow.</span>
+          </h1>
+          <p className="mt-7 max-w-xl text-lg leading-8 text-slate-300">
+            Hi, I'm Ibra Rizqy. An Information Technology graduate, also data science & analytics enthusiast :D.
+          </p>
+          <div className="mt-9 flex flex-wrap gap-3">
+            <a href="#Projects" className="rounded-full bg-[#e96845] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#f58a68]">Explore my work <span className="ml-2">↗</span></a>
+            <a href="#Contact" className="rounded-full border border-slate-500 px-6 py-3 text-sm font-bold text-slate-100 transition hover:border-[#f58a68] hover:text-[#f58a68]">Get in touch</a>
+          </div>
+          <div className="mt-12 flex flex-wrap gap-x-6 gap-y-3 text-xs font-medium uppercase tracking-[0.16em] text-slate-400">
+            <span>Python</span><span>SQL</span><span>React</span><span>Data Analytics</span><span>Machine learning</span>
+          </div>
         </div>
-
-        <div className="w-1/2 flex flex-col justify-center items-center">
-          <img
-            src={images[`../assets/IbraRizqy.jpg`]}
-            alt="My Picture!"
-            className="rounded-2xl shadow-xl border-4 border-teal-700 object-cover"
-          />
+        <div className="relative mx-auto w-full max-w-md">
+          <div className="absolute -inset-4 rounded-[2rem] border border-[#f58a68]/30" />
+          <img src={images["../assets/IbraRizqy.jpg"]} alt="Ibra Rizqy" className="relative aspect-[4/5] w-full rounded-[1.75rem] object-cover grayscale-[20%]" />
+          <div className="absolute -bottom-5 -left-5 rounded-xl border border-white/10 bg-white/10 px-5 py-4 backdrop-blur-md">
+            <p className="font-mono text-xs text-[#f58a68]">BASED IN</p><p className="mt-1 font-semibold">Medan, Indonesia</p>
+          </div>
         </div>
       </div>
-    </>
+    </section>
   );
 }
 
