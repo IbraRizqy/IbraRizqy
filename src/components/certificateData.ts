@@ -2,6 +2,12 @@ import type { CertificationData } from "./types";
 
 export const certifications: CertificationData[] = [
   {
+    title: "ICCAI 2026 Presenter",
+    issuer: "Faculty of Computer Science and Information Technology, Universitas Sumatera Utara",
+    date: "November 2026",
+    link: "https://drive.google.com/file/d/1qOeX0MIvr4wFDjA_I13HqbWujwH1ceOn/view?usp=sharing",
+  },
+  {
     title: "TOEFL Prediction",
     issuer: "Central Course",
     date: "Score: 543 | November 2026",
